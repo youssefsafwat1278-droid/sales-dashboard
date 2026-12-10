@@ -3,6 +3,8 @@
 A small data-visualization project: a retail sales dataset (2,000 orders across 9 Egyptian cities)
 analyzed with Python and visualized as a dashboard (also reproducible in Tableau / Power BI).
 
+**Interactive Tableau dashboard:** https://public.tableau.com/app/profile/youssef.safwat1119/viz/SalesDashboard2024_17969111005860/SalesDashboard2024
+
 ![Dashboard](charts/0_dashboard.png)
 
 ## Project structure
